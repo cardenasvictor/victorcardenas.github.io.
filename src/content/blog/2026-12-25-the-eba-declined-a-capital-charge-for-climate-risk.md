@@ -3,7 +3,7 @@ title: "The EBA declined a capital charge for climate risk. The problem now sits
 date: 2026-12-25
 tag: Climate Credit Risk
 summary: "Europe's banking authority found no basis for a dedicated Pillar 1 treatment of climate exposures. Physical risk now has to be handled in PD and LGD, and 2027 puts a date on it."
-draft: true
+draft: false
 sources:
   - label: "European Banking Authority, Report on the assessment of exposures subject to environmental and social factors in prudential regulation, EBA/REP/2026/27, December 2026"
     url: "https://www.eba.europa.eu/sites/default/files/2026-12/da3daef9-89b3-4dee-b4fb-47e025ec40c0/Report%20on%20the%20assessment%20of%20exposures%20subject%20to%20environmental%20and%20social%20factors%20in%20prudential%20regulation.pdf"
